@@ -1,0 +1,12 @@
+{
+  "name": "prompt-bar",
+  "owner": {
+    "name": "liamtoo"
+  },
+  "plugins": [
+    {
+      "name": "prompt-bar",
+      "source": "./"
+    }
+  ]
+}

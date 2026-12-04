@@ -1,0 +1,6 @@
+{
+  "name": "prompt-bar",
+  "version": "0.1.0",
+  "description": "One bar above the prompt: context and usage-limit rings, prompt cache warmth, and a Master prompt button that rewrites the draft.",
+  "types": "./types/index.d.ts"
+}
