@@ -2,5 +2,9 @@
   "name": "prompt-bar",
   "version": "0.1.0",
   "description": "One bar above the prompt: context and usage-limit rings, prompt cache warmth, and a Master prompt button that rewrites the draft.",
+  "author": {
+    "name": "liamtoo",
+    "url": "https://github.com/liamtoo"
+  },
   "types": "./types/index.d.ts"
 }
